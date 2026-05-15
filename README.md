@@ -1,4 +1,5 @@
 # Secure Notes
+<img width="3072" height="1920" alt="securenotes" src="https://github.com/user-attachments/assets/9e008d3a-310a-4679-bdc8-bf5d219f4b04" />
 
 ## Features
 
